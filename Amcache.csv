@@ -1,0 +1,16 @@
+Key name,# values,# subkeys,Last write timestamp
+C:\Users\Administrator\Desktop\Amcache.hve,,,2026-11-20 14:02:01
+{95df34b9-521b-bf72-6bcf-5a489e9d9152},0,1,2026-11-21 00:07:44
+Root,0,1,2026-11-21 00:07:44
+InventoryApplicationFile,2,6,2026-11-22 11:39:30
+imhex-gui.exe|813615ceda662d91,19,0,2026-11-21 01:34:43
+msdt.exe|56c23008a1717bba,19,0,2026-11-21 00:07:44
+poiplayer.exe|328eb6f3861069fc,19,0,2026-11-21 00:32:57
+svchost.exe|3a3b9820ea882eb4,19,0,2026-11-21 09:46:30
+tiworker.exe|c68a95b826e07875,19,0,2026-11-21 03:59:28
+PermissionsCheckTestKey,0,0,2026-11-22 11:39:30
+Associated deleted records,0,0,
+{95df34b9-521b-bf72-6bcf-5a489e9d9152},0,0,
+Root,0,0,
+InventoryApplicationFile,0,0,
+PermissionsCheckTestKey,0,0,2026-11-22 11:39:30
